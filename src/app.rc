@@ -1,0 +1,40 @@
+#pragma code_page(65001)
+#include "resource.h"
+#include "app_version.h"
+#include <windows.h>
+
+IDI_APP_ICON ICON "../assets/app.ico"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION IP_CHANGER_VERSION_NUMERIC
+ PRODUCTVERSION IP_CHANGER_VERSION_NUMERIC
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "Comments", "作者：倚栏听雨\0"
+            VALUE "CompanyName", "倚栏听雨\0"
+            VALUE "FileDescription", "IP地址修改器\0"
+            VALUE "FileVersion", IP_CHANGER_VERSION_STRING "\0"
+            VALUE "InternalName", "IpAddressChanger\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 倚栏听雨\0"
+            VALUE "OriginalFilename", "IpAddressChanger.exe\0"
+            VALUE "ProductName", "IP地址修改器\0"
+            VALUE "ProductVersion", IP_CHANGER_VERSION_STRING "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END

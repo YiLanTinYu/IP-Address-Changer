@@ -1,0 +1,8 @@
+/build/
+/dist/
+/logs/
+/profiles.ini
+/PROJECT_CONTEXT.md
+*.user
+*.suo
+*.VC.db
